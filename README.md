@@ -1,5 +1,7 @@
 # Gameboard for Windows
 
+A tabletop-simulator-like game with a better experience for complex games.
+
 **[Download GameboardSetup.exe](https://github.com/TAJ4K/gameboard-releases/releases/latest/download/GameboardSetup.exe)** · [Release history and checksums](https://github.com/TAJ4K/gameboard-releases/releases)
 
 Run the installer once on a 64-bit Windows PC. It installs Gameboard for your Windows user and creates desktop and Start menu shortcuts. The game includes its own runtime. No GitHub account is needed.
